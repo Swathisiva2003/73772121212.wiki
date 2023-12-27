@@ -13,7 +13,7 @@
 
 #Q2: Containerization and Orchestration | Docker 
 
-## 1.Download and install Docker in the Ubuntu VM 
+## 1.Download and install Docker in the Ubuntu VM
 ## 2.Create an account in DockerHub with the personal email ID 
 ## 3.Do the following things in the Docker: 
      a.	Pull the image called alpine
@@ -28,7 +28,9 @@
 ## 2.Configure Prometheus to scrape basic metrics from the machine itself. 
 ![promethus configure](https://github.com/Swathisiva2003/73772121212/assets/153175013/5053f17b-7d08-4a1d-a945-da3bc5e143cb)
 
-## 3.Confirm that Prometheus is up and running by accessing its web interface 1M
+## 3.Confirm that Prometheus is up and running by accessing its web interface.
+![prometheus_running](https://github.com/Swathisiva2003/73772121212/assets/153175013/eca761b5-632d-4e53-bf26-8f57deb3f4da)
+
 ## 4.Check the "Targets" page to ensure that Prometheus is successfully scraping metrics. 
 ![promethus target](https://github.com/Swathisiva2003/73772121212/assets/153175013/43d327f4-9006-48b6-b58f-2fe9d14d8c22)
 
@@ -38,9 +40,11 @@
 ## 1.Download and install Grafana in the Ubuntu VM 
 ![grafana installation](https://github.com/Swathisiva2003/73772121212/assets/153175013/d9910b4d-8e5e-4df7-9470-56ffdf24c934)
 
-## 2.Configure Prometheus as a data source in Grafana. 
+## 2.Configure Prometheus as a data source in Grafana.
+![grafana_prometheus (1)](https://github.com/Swathisiva2003/73772121212/assets/153175013/6273e650-1736-4801-a9c3-8b21c24ad626)
 
 ## 3.Create a simple Grafana dashboard that visualizes metrics collected by Prometheus 
+![WhatsApp Image 2023-12-22 at 6 07 35 PM](https://github.com/Swathisiva2003/73772121212/assets/153175013/25bc6542-5ec4-4ab1-a777-4e90c96ac05b)
 
 # Q5: Poster Designing and Presentation: 
 
@@ -71,6 +75,7 @@ Slide 14: Testimonials
 Slide 15: Visual Metrics
 Deliverables: 
 •	PPT soft copy
+
  
 
 
