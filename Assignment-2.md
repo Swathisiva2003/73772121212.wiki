@@ -79,7 +79,17 @@ Slide 14: Testimonials
 Slide 15: Visual Metrics
 Deliverables: 
 •	PPT soft copy
+https://drive.google.com/drive/folders/1rkkMYV2AhMGvlrykOWQVKDZK4ZwhM_Na
 
+# Q8: Dev.to Post: 4M
+## 1.	Create an account in Dev.to website. 1M
+## 2.	Create a public post in the same website for the given tool with the given template: 3M
+    a.	Programming Language used to create that tool
+    b.	Parent Company of that tool
+    c.	Tool Overview: Purpose and Functionality
+    d.	Logo of that tool
+    e.	Whether it is open source or paid one
+https://dev.to/swathisiva2003/telegraf-2lfc
  
 
 
