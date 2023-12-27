@@ -79,7 +79,7 @@ Slide 14: Testimonials
 Slide 15: Visual Metrics
 Deliverables: 
 •	PPT soft copy
-https://drive.google.com/drive/folders/1rkkMYV2AhMGvlrykOWQVKDZK4ZwhM_Na
+https://drive.google.com/drive/folders/1JadFoenSXk-N9PEzC-KIDnnihXlO6wlG
 
 # Q8: Dev.to Post: 4M
 ## 1.	Create an account in Dev.to website. 1M
