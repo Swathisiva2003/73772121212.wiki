@@ -46,6 +46,27 @@
 ![jenkins install](https://github.com/Swathisiva2003/73772121212/assets/153175013/4e9c91be-1f19-4ea1-a3d0-0062591eb15f)
 
 ## 2.Configure Jenkins with the user name of your register number and take the screenshot of the homepage. 
+## 3.Create a freestyle project with the name of REGISTER_NUMBER_CI_JOB to display your register number using echo command 
+![jenkins final](https://github.com/Swathisiva2003/73772121212/assets/153175013/572cd319-e77e-43e0-b624-3f0f1d70962a)
 
+#Q4: Create react app 
 
+## 1.Create a basic react app 
+![react_created](https://github.com/Swathisiva2003/73772121212/assets/153175013/dfdccc73-ee10-494a-99be-81124047a9d2)
+
+## 2.Edit the app to display the below mentioned details: 
+     a.	Name:
+     b.	Department:
+     c.	Year:
+     d.	Register Number:
+     e.	Area of Interest:
+![react2](https://github.com/Swathisiva2003/73772121212/assets/153175013/2457b77d-31a4-4615-b369-961981d65021)
+
+## 3.Test the app locally and take the screenshot
+![react2](https://github.com/Swathisiva2003/73772121212/assets/153175013/8d55bfe6-10e1-4786-abaf-84c0307991e6)
  
+## 4.Deploy the same app in Github Pages 
+![github 5](https://github.com/Swathisiva2003/73772121212/assets/153175013/68cae47d-6685-4d5a-b87d-8818f3044308)
+
+
+
