@@ -70,5 +70,21 @@
 ## 4.Deploy the same app in Github Pages 
 ![github 5](https://github.com/Swathisiva2003/73772121212/assets/153175013/68cae47d-6685-4d5a-b87d-8818f3044308)
 
+#Q5: Deploy the app in Github Pages via Jenkins 
+## 1.Create a new freestyle job in Jenkins with the name of REGISTER_NUMBER_REACT_JOB 
+## 2.Automate the deployment of above created code in this job. The job should be successfully executed 
+## 3.Add the screenshot for each step in GitHub Wiki with the topics and commands 
+
+#Q6: Video Creation Assignment: DevOps in 3 Minutes:
+ 
+##Create a concise and engaging 3-minute video that provides a comprehensive overview of any one of the topics in the given syllabus of DevOps.
+Upload the video in your google drive and share the same with the below mentioned mail IDs.
+      •	[suganya@ksrct.ac.in](mailto:suganya@ksrct.ac.in)
+      •	hodcse@ksrct.ac.in
+   . Deliverables: 
+      •	Video of 3 Minutes or More
+
+
+
 
 
