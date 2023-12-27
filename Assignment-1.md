@@ -46,6 +46,8 @@
 ![jenkins install](https://github.com/Swathisiva2003/73772121212/assets/153175013/4e9c91be-1f19-4ea1-a3d0-0062591eb15f)
 
 ## 2.Configure Jenkins with the user name of your register number and take the screenshot of the homepage. 
+![jenkins final](https://github.com/Swathisiva2003/73772121212/assets/153175013/08a8dde9-f6cd-489c-b2a0-b14b10a79402)
+
 ## 3.Create a freestyle project with the name of REGISTER_NUMBER_CI_JOB to display your register number using echo command 
 ![jenkins final](https://github.com/Swathisiva2003/73772121212/assets/153175013/572cd319-e77e-43e0-b624-3f0f1d70962a)
 
