@@ -83,7 +83,7 @@ Upload the video in your google drive and share the same with the below mentione
       •	hodcse@ksrct.ac.in
    . Deliverables: 
       •	Video of 3 Minutes or More
-
+https://drive.google.com/drive/folders/1rkkMYV2AhMGvlrykOWQVKDZK4ZwhM_Na
 
 
 
