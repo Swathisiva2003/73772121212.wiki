@@ -2,7 +2,7 @@
 ## 1.Download and install Ansible in the Ubuntu VM 
 ![WhatsApp Image 2023-12-21 at 3 13 44 PM](https://github.com/Swathisiva2003/73772121212/assets/153175013/fd62bade-df24-463d-aaa0-cf5b9106ff17)
 
-## 2.Write a playbook to perform the below mentioned things: 5M
+## 2.Write a playbook to perform the below mentioned things: 
      a.	Create a file named Registration_Number.txt 
      b.	Create a file named Registration_Number
      c.	Install the package called tree
@@ -14,8 +14,8 @@
 #Q2: Containerization and Orchestration | Docker 
 
 ## 1.Download and install Docker in the Ubuntu VM 
-## 2.Create an account in DockerHub with the personal email ID 1M
-## 3.Do the following things in the Docker: 4M
+## 2.Create an account in DockerHub with the personal email ID 
+## 3.Do the following things in the Docker: 
      a.	Pull the image called alpine
      b.	Tag the alpine image with your register_number
      c. Push the new image to the dockerhub
