@@ -17,13 +17,6 @@
 ## 1.Download and install Docker in the Ubuntu VM
 ![docker installation](https://github.com/Swathisiva2003/73772121212/assets/153175013/2695399e-cc89-4645-97d8-a3e3a4a7f370)
 
-## 2.Create an account in DockerHub with the personal email ID 
-
-## 3.Do the following things in the Docker: 
-     a.	Pull the image called alpine
-     b.	Tag the alpine image with your register_number
-     c. Push the new image to the dockerhub
-
 # Q3: Prometheus 
 
 ## 1.Download and install Prometheus in the Ubuntu VM 
