@@ -14,7 +14,10 @@
 #Q2: Containerization and Orchestration | Docker 
 
 ## 1.Download and install Docker in the Ubuntu VM
+![docker install](https://github.com/Swathisiva2003/73772121212/assets/153175013/8530a6b3-12ac-4a34-8a37-61bb067ae570)
+
 ## 2.Create an account in DockerHub with the personal email ID 
+
 ## 3.Do the following things in the Docker: 
      a.	Pull the image called alpine
      b.	Tag the alpine image with your register_number
