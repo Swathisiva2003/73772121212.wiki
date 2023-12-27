@@ -71,9 +71,7 @@
 ![github 5](https://github.com/Swathisiva2003/73772121212/assets/153175013/68cae47d-6685-4d5a-b87d-8818f3044308)
 
 #Q5: Deploy the app in Github Pages via Jenkins 
-## 1.Create a new freestyle job in Jenkins with the name of REGISTER_NUMBER_REACT_JOB 
-## 2.Automate the deployment of above created code in this job. The job should be successfully executed 
-## 3.Add the screenshot for each step in GitHub Wiki with the topics and commands 
+![WhatsApp Image 2023-12-27 at 8 45 52 PM (1)](https://github.com/Swathisiva2003/73772121212/assets/153175013/193eeb31-17eb-41d3-9781-5f9981a9a984)
 
 #Q6: Video Creation Assignment: DevOps in 3 Minutes:
  
@@ -83,7 +81,7 @@ Upload the video in your google drive and share the same with the below mentione
       •	hodcse@ksrct.ac.in
    . Deliverables: 
       •	Video of 3 Minutes or More
-https://drive.google.com/drive/folders/1rkkMYV2AhMGvlrykOWQVKDZK4ZwhM_Na
+https://drive.google.com/drive/folders/1JadFoenSXk-N9PEzC-KIDnnihXlO6wlG
 
 
 
