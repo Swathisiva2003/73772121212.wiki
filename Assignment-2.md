@@ -19,7 +19,6 @@
      a.	Pull the image called alpine
      b.	Tag the alpine image with your register_number
      c. Push the new image to the dockerhub
-## 4.Document all the steps with screenshots in GitHub Wiki 1M
 
 # Q3: Prometheus 
 
@@ -34,10 +33,44 @@
 ![promethus target](https://github.com/Swathisiva2003/73772121212/assets/153175013/43d327f4-9006-48b6-b58f-2fe9d14d8c22)
 
 
-# Q4: Grafana 5M
+# Q4: Grafana 
+
 ## 1.Download and install Grafana in the Ubuntu VM 
 ![grafana installation](https://github.com/Swathisiva2003/73772121212/assets/153175013/d9910b4d-8e5e-4df7-9470-56ffdf24c934)
 
-## 2.Configure Prometheus as a data source in Grafana. 1M
-## 3.Create a simple Grafana dashboard that visualizes metrics collected by Prometheus 2M
+## 2.Configure Prometheus as a data source in Grafana. 
+
+## 3.Create a simple Grafana dashboard that visualizes metrics collected by Prometheus 
+
+# Q5: Poster Designing and Presentation: 
+
+## 1.Create a poster by taking any one of the topics in the given syllabus of DevOps. 
+## 2.Please feel free to use any tool by your own. 
+## 3.This should be printed in an A3 Sheet.
+## 4.This is a not a group project.
+![final poster](https://github.com/Swathisiva2003/73772121212/assets/153175013/4bca5fc3-8087-4c3f-9657-710df280fc46)
+
+# Q6: Case Studies of Successful DevOps Implementations: 
+
+## Create a PPT by taking a real-world case studies of companies that have successfully implemented DevOps practices.
+PPT should be having the below mentioned details:
+Slide 1: Title Slide
+Slide 2: Introduction
+Slide 3: Background
+Slide 4: Objectives of DevOps Implementation
+Slide 5: DevOps Practices Implemented
+Slide 6: Implementation Details
+Slide 7: Tools and Technologies Used
+Slide 8: Results and Achievements
+Slide 9: Challenges Faced 
+Slide 10: Solutions and Strategies
+Slide 11: Cultural Impact
+Slide 12: Lessons Learned
+Slide 13: Future Roadmap
+Slide 14: Testimonials
+Slide 15: Visual Metrics
+Deliverables: 
+•	PPT soft copy
+ 
+
 
