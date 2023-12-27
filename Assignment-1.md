@@ -4,7 +4,7 @@
 ![Screenshot (31)](https://github.com/Swathisiva2003/73772121212/assets/153175013/24b96643-45ad-44a6-885a-ebf86e1f94fd)
 
 ## 2.Download the Ubuntu VM from osboxes.org 
-![Screenshot (32)](https://github.com/Swathisiva2003/73772121212/assets/153175013/14a2bde3-8054-4289-a717-c41905237118)
+![Screenshot (34)](https://github.com/Swathisiva2003/73772121212/assets/153175013/2a2cceb1-ea6b-4353-9a37-c5a58ad5f0f6)
 
 ## 3.Import the Ubuntu VM in the virtual box by creating a new VM 
 ![Screenshot (32)](https://github.com/Swathisiva2003/73772121212/assets/153175013/945c15c8-2e94-4e90-96eb-5ee08f49ec4e)
